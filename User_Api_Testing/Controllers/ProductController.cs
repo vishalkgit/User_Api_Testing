@@ -22,5 +22,7 @@ namespace User_Api_Testing.Controllers
             return Ok(res);
         }
 
+       
+
     }
 }
